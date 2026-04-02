@@ -25,7 +25,7 @@ Cursor AIエージェントがサポートするためのスキル集です。
 cd ~/.cursor/skills/
 
 # このリポジトリをクローン（または1スキルだけ取得）
-git clone https://github.com/YOUR_GITHUB_USERNAME/buildics-cursor-skills.git temp
+git clone https://github.com/qiangzhu8888/buildics-cursor-skills.git temp
 cp -r temp/buildics-api ./buildics-api
 rm -rf temp
 ```
@@ -37,7 +37,7 @@ Windows（PowerShell）の場合：
 cd "$env:USERPROFILE\.cursor\skills"
 
 # クローンしてコピー
-git clone https://github.com/YOUR_GITHUB_USERNAME/buildics-cursor-skills.git temp
+git clone https://github.com/qiangzhu8888/buildics-cursor-skills.git temp
 Copy-Item -Recurse temp\buildics-api .\buildics-api
 Remove-Item -Recurse -Force temp
 ```
